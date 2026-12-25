@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Santa Has Quit 🎅💼</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="A parcel from the North Pole is waiting for you 🎅">
+<meta property="og:description" content="Meet your REAL Santa. 30 seconds, one plot twist.">
+<meta property="og:url" content="https://YOUR-SITE.netlify.app/">
+<meta property="og:image" content="https://YOUR-SITE.netlify.app/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Meet your REAL Santa 🎅">
+<meta name="twitter:description" content="30 seconds, one plot twist.">
+<meta name="twitter:image" content="https://YOUR-SITE.netlify.app/assets/og-image.png">
+<link href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Mountains+of+Christmas:wght@700&family=Pacifico&family=Nunito:wght@500;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="snow" aria-hidden="true"></canvas>
+<main>
+ <section id="start">
+  <h1>Santa Has Quit 🎅💼</h1>
+  <p>His replacement is someone you know very well.</p>
+
+  <label for="name">Who’s opening this?</label>
+  <input id="name" maxlength="20" autocomplete="given-name" placeholder="Your name 🎅">
+
+  <label for="job">What’s stealing your sleep?</label>
+  <select id="job" required>
+    <option value="" disabled selected hidden>Confess your occupation 👀</option>
+  </select>
+
+  <select id="sub" hidden></select>
+  <input id="jobText" maxlength="30" placeholder="Confess your occupation 👀" aria-label="Your work" hidden>
+
+  <p><b>Do you want to see your REAL Santa?</b><br>Upload a selfie. Totally optional, no judgment on bed hair! Your photo stays on your phone unless you choose AI Makeover.</p>
+  <label class="btn gold">📸 Take or upload a photo<input id="file" type="file" accept="image/*" hidden></label>
+  <button id="skip" class="btn">Skip, I'm camera shy (show me anyway)</button>
+  <p id="msg" role="status"></p>
+</section>
+
+ <section id="result" hidden>
+  <div id="styles" role="group" aria-label="Card style"></div>
+  <canvas id="card" width="1080" height="1920">Your Santa card</canvas>
+  <p id="joke" class="sr" aria-live="polite"></p>
+  <p id="note" role="status"></p>
+  <div id="tune" hidden>
+   <select id="piece" aria-label="Piece to move"><option value="all">Everything</option><option value="hat">Hat</option><option value="glasses">Glasses</option><option value="beard">Beard</option></select>
+   <label>Size <input id="size" type="range" min="0.4" max="2" step="0.02" value="1"></label>
+   <label>Tilt <input id="tilt" type="range" min="-45" max="45" value="0"></label>
+   <small>Drag the card to move the piece.</small>
+  </div>
+  <div class="bar">
+   <button id="more" class="btn gold wide">Give me another excuse</button>
+   <button id="save" class="btn gold">Download</button>
+   <button id="share" class="btn">Share</button>
+   <button id="fit" class="btn">Fix the fit</button>
+   <button id="ai" class="btn">AI Makeover</button>
+   <button id="again" class="btn">Restart</button>
+  </div>
+ </section>
+ <footer>Crafted with bad jokes &amp; hot chocolate by Pratanu Dolui (Prats) • Merry Christmas 2026!</footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
